@@ -20,7 +20,7 @@ source:
     - patches/0002-support-msvc.patch
 
 build:
-  number: 28
+  number: 29
   script: python -m pip install . -vv --no-deps --no-build-isolation
 
 requirements:
